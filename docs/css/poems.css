@@ -1,0 +1,43 @@
+/* Shared by every poem and the sample home page.
+   Only properties listed in your assignment are used. */
+body {
+  background-color: white;
+  color: #202020;
+  font-size: 20px;
+  margin: 0;
+}
+.page {
+  width: 20em;
+  margin: 40px auto;
+  text-align: left;
+}
+h1 {
+  font-size: 34px;
+  font-weight: bold;
+  margin: 0 0 4px 0;
+}
+.author {
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0 0 24px 0;
+}
+.stanza {
+  margin: 0 0 16px 0;
+}
+.stanza p {
+  margin: 0;
+  padding: 0;
+}
+.navigation {
+  font-size: 16px;
+  margin: 36px 0 0 0;
+  border-top: 1px solid #cccccc;
+  padding-top: 12px;
+}
+a { color: #31546b; }
+.wheelbarrow {
+  display: block;
+  width: 180px;
+  margin: 0 auto 24px auto;
+}
+li { margin-bottom: 12px; }
